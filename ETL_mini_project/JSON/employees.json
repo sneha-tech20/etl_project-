@@ -1,0 +1,42 @@
+[
+    {
+        "id": 101,
+        "name": "AWNISH Kumar",
+        "department": "ai",
+        "salary": "78000",
+        "rating": 92,
+        "email": "AWNISH@GMAIL.COM"
+    },
+    {
+        "id": 102,
+        "name": "rahul",
+        "department": " ",
+        "salary": 45000,
+        "rating": 76,
+        "email": "rahul@gmail.com"
+    },
+    {
+        "id": 103,
+        "name": "abdul",
+        "department": "backend",
+        "salary": 70000,
+        "rating": 88,
+        "email": "ABDUL@gmail.com"
+    },
+    {
+        "id": 101,
+        "name": "sneha",
+        "department": "null",
+        "salary": "95000",
+        "rating": 92,
+        "email": "Sneha@gmail.com"
+    },
+    {
+        "id": 105,
+        "name": "Priya",
+        "department": "Testing",
+        "salary": "ABC",
+        "rating": 65,
+        "email": "sneha@gmail.com"
+    }
+]

@@ -1,0 +1,79 @@
+ETL mini project  : employee salary increment & KPI generation problem statement Techpile  pvt ltd stored emoloyee information in a JSON file.Due to manual data entry, the data contains
+several issues such as extra space,inconsistent letter casing,duplicate record,missing department ,invalid email address ,and salaries stores as a string.
+
+As a data engineer ,your task is build  a complete ETL(extract transform load)pipeline using python input file.
+Employee.json4 
+ 
+
+
+
+[{“id”:101,
+“name”:”sneha yadav”,
+“department”:”ai”,
+“salary”:”60000”,
+“rating”:92,
+“email”:”snehayadav@gmail.com”
+},
+{
+“id”:102,
+“name”:”Rahul”,
+“department”:”backend”,
+“salary”:”70000”,
+“rating”:76,
+“email”:”rahulgmail.com”
+},
+{
+“id”:103,
+“name”:”sakshi”,
+“department”:”ai”,
+“salary”:”60000”,
+“rating”:66,
+“email”:”SAKSHI@gmail.com”
+},
+{
+“id”:104,
+“name”:”syam”,
+“department”:”null”,
+“salary”:”55000”,
+“rating”:96,
+“email”:”syam@gmail.com”
+},
+ 
+{
+“id”:105,
+“name”:”rakhi”,
+“department”:”backend”,
+“salary”:”35000”,
+“rating”:66,
+“email”:”rakhi@gmail.com”
+},
+
+ETL pipeline
+Phase1:Extraxt Read empplyee data from employees. json
+load total record read
+
+Phase2:Transform Text Cleaning
+Remove leading and trailing spaces,
+Convert department name into Uppercase,
+Convert email address into lower case
+Data cleaning
+Remove duplicate employees using employee ID
+Replace duplicate employee using employee Id
+convert salary from string to integer
+Ignore employee having invalid salary
+Validate email address
+Removing invalid employee records
+Bussiness Transformation using map()
+Give every employee a 10% salary increment
+store 
+old_salary
+increment
+new_salary
+using filter()
+find employee whose plain text rating >=80 using reduce()
+calculate
+Total increment
+Total salary
+Highest salary
+Lowest salary
+KPI generation
